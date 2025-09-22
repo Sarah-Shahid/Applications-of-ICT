@@ -1,0 +1,25 @@
+#arithmatic operations.
+a = 2 
+b = 10
+add = a + b
+# + b - c * d
+
+print ("Addition: ", add)
+print ("subtraction: ", a - b)
+print ("Multiplication: ", a * b)
+print ("Division: ", a / b)
+print ("Floor Division: ", a // b)
+print ("Modulus: ", a % b)
+print ("Exponent: ", a ** b)
+
+
+#relational operations.
+z = a < 10
+print (z)
+
+print (a == 10)
+print (b == 3 )
+print ( a != 10 )
+print ( a != 2 )
+print ( b == 10 )
+
